@@ -2,6 +2,7 @@
 
 For notes on most papers, see nessi6:/home/makrai/olvasmany. By now, its sorted by first author but feel free to sort it in order of importance.
 
+## Papers
 * Yoshua Bengio, Aaron Courville, and Pascal Vincent (2014) Representation Learning: A Review and New Perspectives
 Section 2.1 Speech Recognition and Signal Processing
 
@@ -31,12 +32,6 @@ for unexpected comunications environment
 * Geoffrey Hinton, Li Deng, Dong Yu, George Dahl, Abdel-rahman Mohamed (2012) Deep **Neural** Networks for Acoustic Modeling in Speech Recognition
 An overview bz four groups: Toronto, Microsoft, Google, IBM
 
-* Daniel **Jurafsky** and James H. Martin (2008) Speech and Language Processing, 2nd Edition
-Chapter 9: Automatic Speech Recognition (Formerly 7)
-Chapter 10: Speech Recognition: Advanced Topics (New Chapter) 
-
-* András **Kornai** (2007) Mathematical Linguistics
-chapter 8 Linguistic pattern recognition
 
 *Le, H.-S., Oparin, I., Allauzen, A., Gauvin, J.-L., and Yvon, F. (2013) Structured output layer neural network language models for speech recognition
 
@@ -44,7 +39,17 @@ chapter 8 Linguistic pattern recognition
 
 * Jose M. Tribolet and Ronald E. Crochiere (1979) Frequency Domain Coding of Speech
 
-* Don Yu, Li Deng (2014-15) Automatic Speech Recognition (claims to be the first book on ASR from a DNN perspective)
+## Books
+
+
+* András **Kornai** (2007) Mathematical Linguistics
+chapter 8 Linguistic pattern recognition
+
+* Daniel **Jurafsky** and James H. Martin (2008) Speech and Language Processing, 2nd Edition
+Chapter 9: Automatic Speech Recognition (Formerly 7)
+Chapter 10: Speech Recognition: Advanced Topics (New Chapter) 
+
+* Dong Yu, Li Deng (2014-15) Automatic Speech Recognition (claims to be the first book on ASR from a DNN perspective)
 
 ## Acoustic language identification
 
