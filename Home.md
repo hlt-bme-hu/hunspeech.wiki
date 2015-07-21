@@ -44,7 +44,9 @@ chapter 8 Linguistic pattern recognition
 
 * Jose M. Tribolet and Ronald E. Crochiere (1979) Frequency Domain Coding of Speech
 
-## Lang id
+* Don Yu, Li Deng (2014-15) Automatic Speech Recognition (claims to be the first book on ASR from a DNN perspective)
+
+## Acoustic language identification
 
 * L.F. Lamel and J.L. Gauvain (1994) Language Identification Using Phone-based Acoustic Likelihoods
 
