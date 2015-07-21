@@ -1,6 +1,6 @@
 # Bibliography
 
-For notes on most papers, see nessi6:/home/makrai/olvasmany. By now, its sorted by first author but feel free to sort in order of importance.
+For notes on most papers, see nessi6:/home/makrai/olvasmany. By now, its sorted by first author but feel free to sort it in order of importance.
 
 * Yoshua Bengio, Aaron Courville, and Pascal Vincent (2014) Representation Learning: A Review and New Perspectives
 Section 2.1 Speech Recognition and Signal Processing
