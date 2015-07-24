@@ -2,6 +2,12 @@
 
 For notes on most papers, see nessi6:/home/makrai/olvasmany. By now, its sorted by first author but feel free to sort it in order of importance.
 
+## Courses
+
+online http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-345-automatic-speech-recognition-spring-2003/
+
+offline http://www.inf.ed.ac.uk/teaching/courses/asr/
+
 ## Papers
 * Yoshua Bengio, Aaron Courville, and Pascal Vincent (2014) Representation Learning: A Review and New Perspectives
 Section 2.1 Speech Recognition and Signal Processing
