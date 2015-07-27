@@ -1,5 +1,5 @@
 Among existing speech tools, Kaldi seems to be the best choice
-* it performs best in Gaida et al (2014) who compare it to HTK (in association with the decoders HDecode and Julius) and CMU Sphinx (with the decoders pockets phinx and Sphinx-4)
+* it performs best in Gaida et al (2014) who compare it to HTK (in association with the decoders HDecode and Julius) and CMU Sphinx (with the decoders pockets phinx and Sphinx-4). HLT is mentioned in the Kaldi documentation as a serious alternative.
 * it is C++ (the others are in C or seem to be mixed)
 * there's a neural extension http://www.cs.cmu.edu/~ymiao/kaldipdnn.html
 
