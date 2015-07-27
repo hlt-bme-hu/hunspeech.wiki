@@ -1,12 +1,10 @@
-# Bibliography
-
-## Courses
+# Courses
 
 online http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-345-automatic-speech-recognition-spring-2003/
 
 offline http://www.inf.ed.ac.uk/teaching/courses/asr/
 
-## Papers
+# Papers
 
 For notes on most of these, see nessi6:/home/makrai/olvasmany. By now, the list below is sorted by the first author but feel free to sort it in order of importance.
 
