@@ -8,7 +8,7 @@ offline http://www.inf.ed.ac.uk/teaching/courses/asr/
 
 ## Papers
 
-For notes on most of these, see nessi6:/home/makrai/olvasmany. By now, its sorted by first author but feel free to sort it in order of importance.
+For notes on most of these, see nessi6:/home/makrai/olvasmany. By now, the list below is sorted by the first author but feel free to sort it in order of importance.
 
 * Yoshua Bengio, Aaron Courville, and Pascal Vincent (2014) Representation Learning: A Review and New Perspectives
 Section 2.1 Speech Recognition and Signal Processing
