@@ -25,6 +25,8 @@ results in short time. HTK provides the least support and requires much more
 time, knowledge and effort to obtain results of the order of the other
 toolkits.
 
+* One brief introduction that is available online and recommended in the Kaldi tutorial is: M. Gales and S. Young (2007) The Application of Hidden Markov Models in Speech Recognition" Foundations and Trends in Signal Processing 1(3): 195-304
+
 * Mark J. F. Gales, Kate M. Knill, Anton Ragni and Shakti P. Rath (2014) Speech recognition and keyword spotting **for low resource languages**: babel project research at cued
 
 * Gray, A. Jr. and Markel, J. (1976) Distance measures for speech processing
