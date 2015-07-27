@@ -14,7 +14,5 @@ Among existing speech tools, Kaldi seems to be the best choice
 
 * http://www.cs.cmu.edu/~ymiao/kaldipdnn.html
 * http://kaldi-asr.org/doc/dnn.html
-* I don't know what the relation is between these two.
-
-
-
+* nnet3
+* I don't know what the relation is between these
