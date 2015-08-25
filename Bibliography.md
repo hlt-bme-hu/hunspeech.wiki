@@ -2,6 +2,9 @@
 
 online http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-345-automatic-speech-recognition-spring-2003/
 
+Digital signal processing (if you're interested in the basics)
+https://www.coursera.org/course/dsp
+
 offline http://www.inf.ed.ac.uk/teaching/courses/asr/
 
 # Papers
