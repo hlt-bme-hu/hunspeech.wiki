@@ -72,3 +72,14 @@ Chapter 10: Speech Recognition: Advanced Topics (New Chapter)
 * M. Sugiyama (1991) Automatic language recognition using acoustic features
 
 * Marc A Zissman and Kay M Berkling (2001) Automatic language identification
+
+## Speaker diarization
+
+https://en.wikipedia.org/wiki/Speaker_diarisation
+``Speaker diarisation (or diarization) is the process of partitioning an input audio stream into homogeneous segments according to the speaker identity.``
+
+Speaker diarization includes speech detection and speaker id as well.
+
+A survey paper from 2010: http://www1.icsi.berkeley.edu/~vinyals/Files/taslp2011a.pdf Anguerra et al. 2010
+
+A tool called Lium for diarization: www-lium.univ-lemans.fr/diarization
