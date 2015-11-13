@@ -15,4 +15,4 @@ Among existing speech tools, Kaldi seems to be the best choice
 * http://www.cs.cmu.edu/~ymiao/kaldipdnn.html
 * http://kaldi-asr.org/doc/dnn.html
 * nnet3
-* I don't know what the relation is between these
+* I don't know what the relation between these is
