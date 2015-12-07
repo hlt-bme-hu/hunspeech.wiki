@@ -43,7 +43,7 @@ for unexpected comunications environment
 An overview bz four groups: Toronto, Microsoft, Google, IBM
 
 
-*Le, H.-S., Oparin, I., Allauzen, A., Gauvin, J.-L., and Yvon, F. (2013) Structured output layer neural network language models for speech recognition
+* Le, H.-S., Oparin, I., Allauzen, A., Gauvin, J.-L., and Yvon, F. (2013) Structured output layer neural network language models for speech recognition
 
 * [memkite.com/blog/2015/02/11/deep-learning-for-speech-recognition/](http://memkite.com/blog/2015/02/11/deep-learning-for-speech-recognition/)
 
@@ -62,6 +62,8 @@ Chapter 10: Speech Recognition: Advanced Topics (New Chapter)
 * Dong Yu, Li Deng (2014-15) Automatic Speech Recognition (claims to be the first book on ASR from a DNN perspective)
 
 ## Acoustic language identification
+
+* Bing Jiang, Yan Song, Si Wei, Jun-Hua Liu at al (2014) Deep Bottleneck Features for Spoken Language Identification
 
 * L.F. Lamel and J.L. Gauvain (1994) Language Identification Using Phone-based Acoustic Likelihoods
 
