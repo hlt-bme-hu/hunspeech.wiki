@@ -65,6 +65,8 @@ Chapter 10: Speech Recognition: Advanced Topics (New Chapter)
 
 * Bing Jiang, Yan Song, Si Wei, Jun-Hua Liu at al (2014) Deep Bottleneck Features for Spoken Language Identification
 
+* Torres-Carrasquillo PA, Singer E, Kohler MA, et al.. (2002) Approaches to language identification using Gaussian mixture models and **shifted delta cepstral features**. In: Proceedings of the Annual Conference of the ISCA         
+
 * L.F. Lamel and J.L. Gauvain (1994) Language Identification Using Phone-based Acoustic Likelihoods
 
 * Wei-Wei Liu (2014) Phonotactic language recognition based on DNN-HMM acoustic model
