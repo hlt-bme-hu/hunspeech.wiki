@@ -40,7 +40,7 @@ toolkits.
 for unexpected comunications environment
 
 * Geoffrey Hinton, Li Deng, Dong Yu, George Dahl, Abdel-rahman Mohamed (2012) Deep **Neural** Networks for Acoustic Modeling in Speech Recognition
-An overview bz four groups: Toronto, Microsoft, Google, IBM
+An overview by four groups: Toronto, Microsoft, Google, IBM
 
 
 * Le, H.-S., Oparin, I., Allauzen, A., Gauvin, J.-L., and Yvon, F. (2013) Structured output layer neural network language models for speech recognition
