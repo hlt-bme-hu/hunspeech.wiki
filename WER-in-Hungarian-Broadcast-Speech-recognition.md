@@ -1,6 +1,6 @@
 Ádám Varga, Balázs Tarján, Zolltán Tboler, György Szaszák, Tibor Fegyó, Csaba
 Bordás, and Péter Mihajlik
-#Automatic Close Captioning for Live Hun TV Broadcast...
+#Automatic Close Captioning for Live...
 2015
 
 originally, the main feature of this project is the decoder, but for us, the point may be in the related work
