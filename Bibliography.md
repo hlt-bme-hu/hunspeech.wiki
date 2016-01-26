@@ -61,6 +61,10 @@ Chapter 10: Speech Recognition: Advanced Topics (New Chapter)
 
 * Dong Yu, Li Deng (2014-15) Automatic Speech Recognition (claims to be the first book on ASR from a DNN perspective)
 
+## Automatic Speech Recognition for Finno-Ugric Languages
+
+[Peter Smit, Juho Leinonen, Kristiina Jokinen, Mikko Kurimo (2016) Automatic Speech Recognition for Northern Sámi with comparison to other Uralic Languages](https://aaltodoc.aalto.fi/bitstream/handle/123456789/19449/A4_smit_peter_2016.pdf?sequence=1)
+
 ## Acoustic language identification
 
 * Bing Jiang, Yan Song, Si Wei, Jun-Hua Liu at al (2014) Deep Bottleneck Features for Spoken Language Identification
