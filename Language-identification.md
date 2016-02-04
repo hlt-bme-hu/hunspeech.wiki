@@ -1,0 +1,19 @@
+# Language identification (acoustic)
+
+* Bing Jiang, Yan Song, Si Wei, Jun-Hua Liu at al (2014) Deep Bottleneck Features for Spoken Language Identification
+
+* L.F. Lamel and J.L. Gauvain (1994) Language Identification Using Phone-based Acoustic Likelihoods
+
+* Wei-Wei Liu (2014) Phonotactic language recognition based on DNN-HMM acoustic model
+
+* Grégoire Montavon (2009) Deep learning for spoken language identification
+
+* M. Sugiyama (1991) Automatic language recognition using acoustic features
+
+* Marc A Zissman and Kay M Berkling (2001) Automatic language identification
+
+## Shifted delta cepstral features
+
+* Torres-Carrasquillo PA, Singer E, Kohler MA, et al.. (2002) Approaches to language identification using Gaussian mixture models and shifted delta cepstral features. In: Proceedings of the Annual Conference of the ISCA         
+
+* W.M. Campbell, J.P. Campbell, D.A. Reynolds, E. Singer, P.A. Torres-Carrasquillo (2004) Support vector machines for speaker and language recognition
