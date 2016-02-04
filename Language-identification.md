@@ -1,5 +1,9 @@
 # Language identification (acoustic)
 
+[Odyssey:](http://www.speakerodyssey.com/) The Speaker and Language Recognition Workshop
+
+## Bibliography
+
 * Bing Jiang, Yan Song, Si Wei, Jun-Hua Liu at al (2014) Deep Bottleneck Features for Spoken Language Identification
 
 * L.F. Lamel and J.L. Gauvain (1994) Language Identification Using Phone-based Acoustic Likelihoods
@@ -12,7 +16,7 @@
 
 * Marc A Zissman and Kay M Berkling (2001) Automatic language identification
 
-## Shifted delta cepstral features
+### Shifted delta cepstral features
 
 * Torres-Carrasquillo PA, Singer E, Kohler MA, et al.. (2002) Approaches to language identification using Gaussian mixture models and shifted delta cepstral features. In: Proceedings of the Annual Conference of the ISCA         
 
