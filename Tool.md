@@ -15,7 +15,9 @@
   * the free license is research-only, there is a paying commercial license
   * command line interface seems to be enough for anything, no need to write code
   * everything neeed for ASR seems to be supported
-* [scipy.signal](http://docs.scipy.org/doc/scipy/reference/tutorial/signal.html)
+* scipy
+  * <a href="https://github.com/jameslyons/python_speech_features" target="_blank">MFCC</a>
+  * <a href="http://docs.scipy.org/doc/scipy/reference/tutorial/signal.html" target="_blank">scipy.signal</a>
 
 # Speaker diarization
 * [SHoUT](shout-toolkit.sourceforge.net/) speech recognition toolkit
