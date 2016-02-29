@@ -1,4 +1,5 @@
 # Low-level libraries
+* collection of Python audio manipulation libraries: https://wiki.python.org/moin/Audio/
 * Aquila
   * C++11 library, raw feature extraction
   * MFCC, FFT etc. supported
