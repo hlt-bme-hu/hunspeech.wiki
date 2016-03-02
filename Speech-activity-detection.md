@@ -8,7 +8,7 @@ So far I've experimented with the default English model that is available alongs
 I used a youtube video for testing.
 SHOUT only works on raw, 16-bit, little endian audio files, so I first converted the test file:
 
-    sox /mnt/store/home/hlt/Speech/YouTube/ytube-oPKmnp0-qcM.mp3 --bits 16 --encoding signed-integer --endian little ~judit/projects/speech/shout_exp/ytube-oPKmnp0-qcM.raw
+    sox /mnt/store/home/hlt/Speech/YouTube/ytube-oPKmnp0-qcM.mp3 --bits 16 -c 1 --endian little ~judit/projects/speech/shout_exp/ytube-oPKmnp0-qcM.raw
 
 Then the segmentation can be invoked:
 
