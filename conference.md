@@ -1,3 +1,5 @@
+Not appropriate: Interspeech
+
 |short name|date| loc | www | submission| notifications|full name|
 |---|---|---|---|---|---|---|
 |SPECOM | August 23-27|Budapest | www.hte.hu/specom2016 | April 08--15|May   15|
