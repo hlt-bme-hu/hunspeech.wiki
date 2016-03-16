@@ -11,3 +11,4 @@
 
 * passed: EUSIPCO, ICASSP, ICSLP, Interspeech, Odyssey (Speaker and Language Recognition), SpeechTEK, TSD, [and more](http://www.wikicfp.com/cfp/call?conference=speech)
   * Interspeech is an annual conference organized by ISCA. It brings together two previous series of biennial international conferences: EUROSPEECH, the European Conference on Speech Communication and Technology, and ICSLP, the International Conference on Spoken Language Processing. - See more at: http://www.interspeech2016.org/About-the-Conference#sthash.00bIS2O8.dpuf
+* biennial, odd years: www.sped2015.ro/
