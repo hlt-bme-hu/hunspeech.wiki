@@ -1,6 +1,6 @@
 # Language identification (acoustic)
 
-* NIST 2015 Language Recognition i-Vector Machine Learning Challenge [one](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [other](https://ivectorchallenge.nist.gov/)
+* NIST 2015 Language Recognition i-Vector Machine Learning Challenge [page 1](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [page 2](https://ivectorchallenge.nist.gov/)
 * [Odyssey:](http://www.speakerodyssey.com/) The Speaker and Language Recognition Workshop
 
 ## shifted delta cepstra (SDC) in matlab
