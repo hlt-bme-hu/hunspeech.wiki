@@ -1,9 +1,13 @@
 # Language identification (acoustic)
 
-* NIST 2015 Language Recognition i-Vector Machine Learning Challenge [page 1](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [page 2](https://ivectorchallenge.nist.gov/)
 * [Odyssey:](http://www.speakerodyssey.com/) The Speaker and Language Recognition Workshop
+
+## i-Vector
+
+* NIST 2015 Language Recognition i-Vector Machine Learning Challenge [page 1](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [page 2](https://ivectorchallenge.nist.gov/)
 * D. Martinez, Oldricht Plchot, Lukas Burget, Ondrej Glembek and Pavel Matejka (Interspeech, 2011) Language Recognition in iVectors Space
-* [ALIZE/LIA_RAL: TotalVariability for speech](http://mistral.univ-avignon.fr/mediawiki/index.php/I-Vectors)
+* speaker id: https://pypi.python.org/pypi/bob.spear/1.1.2
+* langrec [ALIZE/LIA_RAL: TotalVariability for speech](http://mistral.univ-avignon.fr/mediawiki/index.php/I-Vectors)
 
 ## shifted delta cepstra (SDC) in matlab
 
