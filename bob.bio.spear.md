@@ -3,7 +3,7 @@ This page is about the python package bob.bio.spear that implements iVectors i.a
 # Comments on the [documentation](http://pythonhosted.org/bob.bio.spear/index.html)
 ## Verification
 ```bash
-makrai@ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify
+ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify
 ```
 
 
