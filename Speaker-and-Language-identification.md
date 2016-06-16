@@ -3,10 +3,10 @@
 # i-Vector
 
 * NIST 2015 Language Recognition i-Vector Machine Learning Challenge [page 1](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [page 2](https://ivectorchallenge.nist.gov/)
-* D. Martinez, Oldricht Plchot, Lukas Burget, Ondrej Glembek and Pavel Matejka (Interspeech, 2011) Language Recognition in iVectors Space
-* speaker id: https://pypi.python.org/pypi/bob.spear/1.1.2
-* langrec [ALIZE/LIA_RAL: TotalVariability for speech](http://mistral.univ-avignon.fr/mediawiki/index.php/I-Vectors)
-* original i-vector paper (behind paywall): Dehak et al.: Front-End Factor Analysis for Speaker Verification (2011) http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5545402
+* bib
+  * D. Martinez, Oldricht Plchot, Lukas Burget, Ondrej Glembek and Pavel Matejka (Interspeech, 2011) Language Recognition in iVectors Space
+  * seminal paper (behind paywall): Dehak et al.: Front-End Factor Analysis for Speaker Verification (2011) http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5545402
+* [tools](https://github.com/juditacs/hunspeech/wiki/Tool#i-vectors)
 
 # shifted delta cepstra (SDC) in matlab
 
