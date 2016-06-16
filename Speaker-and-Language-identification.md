@@ -23,7 +23,7 @@
   * baselines
     * Setting up your Database
       * [installation.html#databases](https://pythonhosted.org/bob.bio.base/installation.html#databases)
-        * https://pythonhosted.org/bob.db.verification.utils/implemented.html#speaker-recognition-databases
+        * [Databases that Implement the Database Interface](https://pythonhosted.org/bob.db.verification.utils/implemented.html#speaker-recognition-databases)
           * MOBIO
           * NIST SRE 2012 Database
           * Voxforge https://github.com/bioidiap/bob.db.voxforge
