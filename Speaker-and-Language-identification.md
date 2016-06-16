@@ -6,9 +6,8 @@
 * bib
   * D. Martinez, Oldricht Plchot, Lukas Burget, Ondrej Glembek and Pavel Matejka (Interspeech, 2011) Language Recognition in iVectors Space
   * seminal paper (behind paywall): Dehak et al.: Front-End Factor Analysis for Speaker Verification (2011) http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5545402
-* [tools](https://github.com/juditacs/hunspeech/wiki/Tool#i-vectors)
 
-# tool
+## tool
 
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
 * [MSR Identity Toolbox (With Binaries), matlab](http://research.microsoft.com/en-us/downloads/2476c44a-1f63-4fe0-b805-8c2de395bb2c/)
