@@ -8,7 +8,23 @@
   * seminal paper (behind paywall): Dehak et al.: Front-End Factor Analysis for Speaker Verification (2011) http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5545402
 * [tools](https://github.com/juditacs/hunspeech/wiki/Tool#i-vectors)
 
-# shifted delta cepstra (SDC) in matlab
+# tool
+
+* [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
+* [MSR Identity Toolbox (With Binaries), matlab](http://research.microsoft.com/en-us/downloads/2476c44a-1f63-4fe0-b805-8c2de395bb2c/)
+  * it can also be used for other speech related applications such as language, dialect, and accent identification
+  * Seyed Omid Sadjadi, Malcolm Slaney, and Larry Heck, MSR Identity Toolbox v1.0: A MATLAB Toolbox for Speaker-Recognition Research, in Speech and Language Processing Technical Committee Newsletter, IEEE, November 2013
+* https://pypi.python.org/pypi/bob.bio.spear
+* https://www.idiap.ch/scientific-research/resources/kaldi-ivector
+
+## bob.bio.spear
+
+* mailing list https://groups.google.com/forum/#!forum/bob-devel
+* notes following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) Version or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
+  * baselines
+    * Setting up your Database
+
+# Attic: shifted delta cepstra (SDC) in matlab
 
 <a href="http://www.mathworks.com/matlabcentral/fileexchange/31478-shifted-delta-coefficients--sdc--computation-from-mel-frequency-cepstral-coefficients--mfcc-" target="_blank">SDC</a> based on the <a href="http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/voicebox.html" target="_blank">VOICEBOX</a> Speech Processing Toolbox for MATLAB
 
