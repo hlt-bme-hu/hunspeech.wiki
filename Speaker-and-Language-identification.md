@@ -23,11 +23,13 @@
   * baselines
     * Setting up your Database
 
-# Attic: shifted delta cepstra (SDC) in matlab
+# Attic
+
+## shifted delta cepstra (SDC) in matlab
 
 <a href="http://www.mathworks.com/matlabcentral/fileexchange/31478-shifted-delta-coefficients--sdc--computation-from-mel-frequency-cepstral-coefficients--mfcc-" target="_blank">SDC</a> based on the <a href="http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/voicebox.html" target="_blank">VOICEBOX</a> Speech Processing Toolbox for MATLAB
 
-# Bibliography
+## Bibliography
 
 * Bing Jiang, Yan Song, Si Wei, Jun-Hua Liu at al (2014) Deep Bottleneck Features for Spoken Language Identification
 
@@ -41,7 +43,7 @@
 
 * Marc A Zissman and Kay M Berkling (2001) Automatic language identification
 
-## Shifted delta cepstral features
+### Shifted delta cepstral features
 
 * Torres-Carrasquillo PA, Singer E, Kohler MA, et al.. (2002) Approaches to language identification using Gaussian mixture models and shifted delta cepstral features. In: Proceedings of the Annual Conference of the ISCA         
 
