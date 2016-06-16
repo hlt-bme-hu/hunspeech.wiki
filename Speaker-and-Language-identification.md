@@ -22,6 +22,7 @@
 * notes following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) Version or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
   * baselines
     * Setting up your Database
+      * [installation.html#databases](https://pythonhosted.org/bob.bio.base/installation.html#databases)
 
 # Attic
 
