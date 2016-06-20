@@ -9,7 +9,7 @@ This page is about the python package bob.bio.spear that implements iVectors i.a
           * MOBIO -- we 
           * NIST SRE 2012 Database
           * Voxforge https://github.com/bioidiap/bob.db.voxforge `/mnt/store/hlt/Speech/**VoxForge**/`, transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
-* [baseline-experiments](http://pythonhosted.org/bob.bio.spear/baselines.html#running-baseline-experiments)
+* [Running Baseline Experiments](http://pythonhosted.org/bob.bio.spear/baselines.html#running-baseline-experiments)
 
 ```bash
 ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify
