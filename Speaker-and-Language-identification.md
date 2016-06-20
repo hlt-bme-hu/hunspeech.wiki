@@ -14,7 +14,7 @@
   * it can also be used for other speech related applications such as language, dialect, and accent identification
   * Seyed Omid Sadjadi, Malcolm Slaney, and Larry Heck, MSR Identity Toolbox v1.0: A MATLAB Toolbox for Speaker-Recognition Research, in Speech and Language Processing Technical Committee Newsletter, IEEE, November 2013
 * https://pypi.python.org/pypi/bob.bio.spear
-* https://www.idiap.ch/scientific-research/resources/kaldi-ivector
+* https://github.com/idiap/kaldi-ivector (https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
 
 # Attic
 
