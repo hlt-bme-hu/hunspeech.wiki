@@ -1,6 +1,14 @@
 This page is about the python package bob.bio.spear that implements iVectors i.a. that are mainstream both in speaker and language recognition. The package is installed on all Weasley servers.
 
-# Comments on the [documentation](http://pythonhosted.org/bob.bio.spear/index.html)
+* mailing list https://groups.google.com/forum/#!forum/bob-devel
+* notes following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) Version or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
+  * baselines
+    * Setting up your Database
+      * [installation.html#databases](https://pythonhosted.org/bob.bio.base/installation.html#databases)
+        * [Databases that Implement the Database Interface](https://pythonhosted.org/bob.db.verification.utils/implemented.html#speaker-recognition-databases)
+          * MOBIO
+          * NIST SRE 2012 Database
+          * Voxforge https://github.com/bioidiap/bob.db.voxforge
 ## Verification
 ```bash
 ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify
