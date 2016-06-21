@@ -12,3 +12,4 @@ This page is about the python2 package bob.bio.spear that implements iVectors i.
 * [Running Baseline Experiments](http://pythonhosted.org/bob.bio.spear/baselines.html#running-baseline-experiments)
 `ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify`
   * [Biometric](https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-experiments)
+    * Running in Parallel TODO
