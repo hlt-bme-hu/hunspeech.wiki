@@ -10,7 +10,5 @@ This page is about the python package bob.bio.spear that implements iVectors i.a
           * NIST SRE 2012 Database
           * Voxforge https://github.com/bioidiap/bob.db.voxforge `/mnt/store/hlt/Speech/**VoxForge**/`, transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
 * [Running Baseline Experiments](http://pythonhosted.org/bob.bio.spear/baselines.html#running-baseline-experiments)
-
-```bash
-ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify
-```
+`ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify`
+  * [Biometric](https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-experiments)
