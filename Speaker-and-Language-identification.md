@@ -9,12 +9,12 @@
 
 ## tool
 
+* https://pypi.python.org/pypi/bob.bio.spear
+* https://github.com/idiap/kaldi-ivector (https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
 * [MSR Identity Toolbox (With Binaries), matlab](http://research.microsoft.com/en-us/downloads/2476c44a-1f63-4fe0-b805-8c2de395bb2c/) -- bad license
   * it can also be used for other speech related applications such as language, dialect, and accent identification
   * Seyed Omid Sadjadi, Malcolm Slaney, and Larry Heck, MSR Identity Toolbox v1.0: A MATLAB Toolbox for Speaker-Recognition Research, in Speech and Language Processing Technical Committee Newsletter, IEEE, November 2013
-* https://pypi.python.org/pypi/bob.bio.spear
-* https://github.com/idiap/kaldi-ivector (https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
 
 # Attic
 
