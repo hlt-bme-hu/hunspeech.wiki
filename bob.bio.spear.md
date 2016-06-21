@@ -1,4 +1,4 @@
-This page is about the python package bob.bio.spear that implements iVectors i.a. that are mainstream both in speaker and language recognition. The package is installed on all Weasley servers.
+This page is about the python2 package bob.bio.spear that implements iVectors i.a. that are mainstream both in speaker and language recognition. The package is installed on all Weasley servers.
 
 * mailing list https://groups.google.com/forum/#!forum/bob-devel
 * notes following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) Version or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
