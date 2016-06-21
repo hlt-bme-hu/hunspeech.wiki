@@ -5,6 +5,10 @@ This page is about the python package bob.bio.spear that implements iVectors i.a
   * baselines
     * Setting up your Database
       * [installation.html#databases](https://pythonhosted.org/bob.bio.base/installation.html#databases)
+`~/.bob_bio_databases.txt` should be 
+```txt
+[YOUR_VOXFORGE_WAV_DIRECTORY] = /mnt/store/hlt/Speech/VoxForge/bob.bio.spear
+```
         * [Databases that Implement the Database Interface](https://pythonhosted.org/bob.db.verification.utils/implemented.html#speaker-recognition-databases)
           * MOBIO -- we 
           * NIST SRE 2012 Database
