@@ -13,3 +13,9 @@ This page is about the python2 package bob.bio.spear that implements iVectors i.
 `ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify`
   * [Biometric](https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-experiments)
     * Running in Parallel TODO
+    * Command Line Options to change Default Behavior
+      * Re-using Parts of Experiments
+      * Database-dependent Arguments: development and evaluation set; ZT score normalization
+    * Other Arguments
+      * Calibration: training the score calibration on the scores of the 'dev' group and execute it to all available groups
+      * Unsuccessful Preprocessing
