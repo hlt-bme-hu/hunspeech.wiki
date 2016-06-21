@@ -18,7 +18,6 @@ following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/in
 `ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify`
 * [The Algorithms](http://pythonhosted.org/bob.bio.spear/baselines.html#the-algorithms)
   * Evaluation Results
-    * https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-evaluate
   * Experiments on different databases
 
 ## [experiments](https://pythonhosted.org/bob.bio.base/experiments.html)
@@ -31,3 +30,4 @@ following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/in
   * Other Arguments
     * Calibration: training the score calibration on the scores of the 'dev' group and execute it to all available groups
     * Unsuccessful Preprocessing
+* [evaluate](https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-evaluate)
