@@ -20,3 +20,6 @@ This page is about the python2 package bob.bio.spear that implements iVectors i.
       * Calibration: training the score calibration on the scores of the 'dev' group and execute it to all available groups
       * Unsuccessful Preprocessing
   * [The Algorithms](http://pythonhosted.org/bob.bio.spear/baselines.html#the-algorithms)
+  * Evaluation Results
+    * https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-evaluate
+  * Experiments on different databases
