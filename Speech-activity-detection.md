@@ -55,3 +55,11 @@ sys     0m27.802s
 ~~~
 
 * all three categories are found, the output is basically useless, I'll try to measure accuracy
+
+# Youtube folk tale
+
+* `/mnt/store/home/hlt/Speech/YouTube/ytube-pmlwnRdPRho.mp3`
+* `/mnt/store/home/judit/speech/tmp/yt_nepmese.raw`
+* SIL and SPEECH
+* SPEECH contains jingle, otherwise pure speech
+* SIL: the input file does not contain much silence. SHOUT labels chello music as silence. The beginning of each many words are also labeled as silence.
