@@ -37,3 +37,21 @@ I didn't measure running times but it seems that segmenting Zita's files are muc
 ## Zita
 
 * `/mnt/store/hlt/Speech/Zita/wav/RZ_430a.wav`
+* 1920 sec
+* segmenting ran for 7m and gave errors
+
+~~~
+time ./shout_segment -a /mnt/store/home/judit/speech/tmp/kossuth_5m.raw --am-segment /home/judit/projects/speech/shout_exp/shout_models/shout.sad -mo ~/projects/speech/sad_eval/kossuth_segments
+time ./shout_segment -a /mnt/store/home/judit/speech/tmp/zita_example.raw --am-segment /home/judit/projects/speech/shout_exp/shout_models/shout.sad -mo ~/projects/speech/sad_eval/zita_segments
+       Winner: 2
+       Denom: 57.502819
+No splitting for this PDF... (1,0)
+No splitting for this PDF... (1,0)
+No splitting for this PDF... (1,0)
+No splitting for this PDF... (1,0)
+No splitting for this PDF... (1,0)
+
+real    7m7.166s
+user    7m3.546s
+sys     0m27.802s
+~~~
