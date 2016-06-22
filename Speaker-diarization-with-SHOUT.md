@@ -11,6 +11,6 @@
 * 20 min
 * Fairly accurate, some dialog with similar voices get grouped together
 
-## Zita
-* 
-* 
+## Réger Zita
+* RZ with a small child
+* SAD is quit accurate, diarization is not usable
