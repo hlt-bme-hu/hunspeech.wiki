@@ -17,6 +17,8 @@ Then the segmentation can be invoked:
 
 # Manual evaluation
 
+I didn't measure running times but it seems that segmenting Zita's files are much slower than the other two.
+
 ## Jewel
 
 * `/mnt/store/home/hlt/Speech/Jewels/wav_mono_16kHz_16bit_little/CD_4_Track_04.wav`
