@@ -20,16 +20,18 @@ Then the segmentation can be invoked:
 ## Jewel
 
 * `/mnt/store/home/hlt/Speech/Jewels/wav_mono_16kHz_16bit_little/CD_4_Track_04.wav`
-  * segments: `jewel_segments`
+* segments: `jewel_segments`
 * only SIL (silence) and SPEECH segments were found by SHOUT
 * grouped segments (see https://github.com/juditacs/hunspeech/blob/master/speech_activity_detection/segment_file.py) suggest that it is 100% accurate
 
-# Misc
+## Kossuth radio
 
-Cut first two seconds of an mp3 (works only if mp3 handler is installed - I don't know which package is needed):
+* `/mnt/store/home/judit/speech/tmp/kossuth_5m.wav`
+* segments: `/home/judit/projects/speech/sad_eval/audio_segments/kossuth_joined/`
+* only SIL and SPEECH
+* SIL is actually the bell before the news (midday bell)
+* SPEECH contains the jingle (a few seconds), other than that it is pure speech
 
-    sox in.mp3 out.mp3 trim 0 2
+## Zita
 
-ffmpeg works on the Weasleys:
-
-    ffmpeg -ss 0 -t 300 -i /mnt/store/home/hlt/Speech/Radio/kossuth/20160621_120000_1.mp3 /mnt/store/home/judit/speech/tmp/kossuth_5m.mp3
+* `/mnt/store/hlt/Speech/Zita/wav/RZ_430a.wav`
