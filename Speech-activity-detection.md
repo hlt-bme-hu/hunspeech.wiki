@@ -62,4 +62,4 @@ sys     0m27.802s
 * `/mnt/store/home/judit/speech/tmp/yt_nepmese.raw`
 * SIL and SPEECH
 * SPEECH contains jingle, otherwise pure speech
-* SIL: the input file does not contain much silence. SHOUT labels chello music as silence. The beginning of each many words are also labeled as silence.
+* SIL: the input file does not contain much silence. SHOUT labels chello music as silence. The beginning of each many words are also labeled as silence. IMHO adding 0.1-0.2 second to the beginning of the SPEECH segments would improve the quality.
