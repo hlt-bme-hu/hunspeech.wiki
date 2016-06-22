@@ -9,8 +9,9 @@
 ## Nemzetiség rádió
 * ~/Proj/diarization/shout/data2/20160301_120000_4_process_0_20.wav
 * 20 min
-* Fairly accurate, some dialog with similar voices get grouped together
+* Fairly accurate (with 10-15 seconds of random mixed groups + some dialog with similar voices get grouped together)
 
 ## Réger Zita
 * RZ with a small child
-* SAD is quit accurate, diarization is not usable
+* 32 min
+* SAD is quite accurate, diarization is not usable
