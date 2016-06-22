@@ -23,3 +23,9 @@ Then the segmentation can be invoked:
   * segments: `jewel_segments`
 * only SIL (silence) and SPEECH segments were found by SHOUT
 * grouped segments (see https://github.com/juditacs/hunspeech/blob/master/speech_activity_detection/segment_file.py) suggest that it is 100% accurate
+
+# Misc
+
+Cut first two seconds of an mp3 (should work for other formats):
+
+    sox in.mp3 out.mp3 trim 0 2
