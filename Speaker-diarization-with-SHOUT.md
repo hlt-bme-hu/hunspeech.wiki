@@ -10,3 +10,7 @@
 * ~/Proj/diarization/shout/data2/20160301_120000_4_process_0_20.wav
 * 20 min
 * Fairly accurate, some dialog with similar voices get grouped together
+
+## Zita
+* 
+* 
