@@ -15,4 +15,11 @@ Then the segmentation can be invoked:
     cd /home/judit/tools/shout/release-2010-version-0-3/release/src
     ./shout_segment -a ~judit/projects/speech/shout_exp/ytube-oPKmnp0-qcM.raw --am-segment /home/judit/projects/speech/shout_exp/shout_models/shout.sad -mo segments.out
 
-Evaluation is in progress.
+# Manual evaluation
+
+## Jewel
+
+* `/mnt/store/home/hlt/Speech/Jewels/wav_mono_16kHz_16bit_little/CD_4_Track_04.wav`
+  * segments: `jewel_segments`
+* only SIL (silence) and SPEECH segments were found by SHOUT
+* grouped segments (see https://github.com/juditacs/hunspeech/blob/master/speech_activity_detection/segment_file.py) suggest that it is 100% accurate
