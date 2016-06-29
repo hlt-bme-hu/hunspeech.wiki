@@ -17,7 +17,7 @@
 * http://kaldi-asr.org/doc/tutorial.html, especially
   * http://kaldi-asr.org/doc/io_tut.html
   * http://kaldi-asr.org/doc/data_prep.html
-* ivector https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
+* speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
 
 ## non-kaldi
 
