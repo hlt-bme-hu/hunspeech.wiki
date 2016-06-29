@@ -12,6 +12,7 @@
 * https://www.quora.com/What-are-some-speaker-recognition-toolkits
 * https://pypi.python.org/pypi/bob.bio.spear
 * https://github.com/idiap/kaldi-ivector (https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
+  * https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
   * [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
