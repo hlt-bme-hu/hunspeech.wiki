@@ -1,18 +1,26 @@
 * [Odyssey:](http://www.speakerodyssey.com/) The Speaker and Language Recognition Workshop
 
-# i-Vector
+# i-Vector challange and bibliography
 
 * NIST 2015 Language Recognition i-Vector Machine Learning Challenge [page 1](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [page 2](https://ivectorchallenge.nist.gov/)
 * bib
   * D. Martinez, Oldricht Plchot, Lukas Burget, Ondrej Glembek and Pavel Matejka (Interspeech, 2011) Language Recognition in iVectors Space
   * seminal paper (behind paywall): Dehak et al.: Front-End Factor Analysis for Speaker Verification (2011) http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5545402
 
-## tool
+# tool
+
+## [kaldi-ivector](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
+
+### tutor
+* http://kaldi-asr.org/doc/tutorial.html, especially
+  * http://kaldi-asr.org/doc/io_tut.html
+  * http://kaldi-asr.org/doc/data_prep.html
+* ivector https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
+
+## non-kaldi
 
 * https://www.quora.com/What-are-some-speaker-recognition-toolkits
 * https://pypi.python.org/pypi/bob.bio.spear
-* https://github.com/idiap/kaldi-ivector (https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
-  * https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
   * [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
