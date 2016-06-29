@@ -9,7 +9,9 @@
 
 # tool
 
-## [kaldi-ivector](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
+## [kaldi-ivector](https://github.com/idiap/kaldi-ivector) 
+
+(or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
 
 ### tutor
 * http://kaldi-asr.org/doc/tutorial.html, especially
