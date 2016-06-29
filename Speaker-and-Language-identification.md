@@ -9,6 +9,7 @@
 
 ## tool
 
+* https://www.quora.com/What-are-some-speaker-recognition-toolkits
 * https://pypi.python.org/pypi/bob.bio.spear
 * https://github.com/idiap/kaldi-ivector (https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
