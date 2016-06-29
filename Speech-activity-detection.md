@@ -56,6 +56,10 @@ sys     0m27.802s
 
 * all three categories are found, the output is basically useless, I'll try to measure accuracy
 
+### Noise filtering with Audacity
+
+Audacity has a built-in noise filtering capability, it works pretty well.
+
 # Youtube folk tale
 
 * `/mnt/store/home/hlt/Speech/YouTube/ytube-pmlwnRdPRho.mp3`
