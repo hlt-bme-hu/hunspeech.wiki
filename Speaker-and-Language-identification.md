@@ -16,7 +16,7 @@
   * [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
 * HTK
-* [MSR Identity Toolbox (With Binaries), matlab](http://research.microsoft.com/en-us/downloads/2476c44a-1f63-4fe0-b805-8c2de395bb2c/) -- non-commercial license
+* [MSR Identity Toolbox (With Binaries), matlab](https://www.microsoft.com/en-us/research/publication/msr-identity-toolbox-v1-0-a-matlab-toolbox-for-speaker-recognition-research/) -- license?
   * it can also be used for other speech related applications such as language, dialect, and accent identification
   * Seyed Omid Sadjadi, Malcolm Slaney, and Larry Heck, MSR Identity Toolbox v1.0: A MATLAB Toolbox for Speaker-Recognition Research, in Speech and Language Processing Technical Committee Newsletter, IEEE, November 2013
 
