@@ -22,6 +22,7 @@
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
   * [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
 * http://lium.univ-lemans.fr/sidekit/
+  * Compatibilities: ALIZE, BOSARIS, HTK, LIBSVM
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
 * HTK
 * [MSR Identity Toolbox (With Binaries), matlab](https://www.microsoft.com/en-us/download/details.aspx?id=52279)
