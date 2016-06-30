@@ -13,15 +13,15 @@
   * [quora](https://www.quora.com/What-are-some-speaker-recognition-toolkits)
   * [researchgate](https://www.researchgate.net/post/Can_someone_introduce_me_to_i_vector_approach_for_speaker_recognition)
 * [kaldi-ivector](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
-* tutor
-  * http://kaldi-asr.org/doc/tutorial.html, especially
-    * http://kaldi-asr.org/doc/io_tut.html
-    * http://kaldi-asr.org/doc/data_prep.html
+  * tutor
+    * http://kaldi-asr.org/doc/tutorial.html, especially
+      * http://kaldi-asr.org/doc/io_tut.html
+      * http://kaldi-asr.org/doc/data_prep.html
   * speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
-
 * https://pypi.python.org/pypi/bob.bio.spear
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
   * [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
+* http://lium.univ-lemans.fr/sidekit/
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
 * HTK
 * [MSR Identity Toolbox (With Binaries), matlab](https://www.microsoft.com/en-us/download/details.aspx?id=52279)
