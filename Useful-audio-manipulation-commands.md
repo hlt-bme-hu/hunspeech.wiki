@@ -24,7 +24,7 @@ This works for mp3 too. The output is in seconds.
 
     ffmpeg -i in.mp3 out.wav
 
-# .sph: a-law to u-law (by Uwe)
+## .sph: a-law to u-law (by Uwe)
 
 Florian Schiel from the IPS suggested to use '-t raw', since for some
 reason sox does not bring together sph and a-law.
