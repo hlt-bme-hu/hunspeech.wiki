@@ -14,11 +14,13 @@ This works for mp3 too. The output is in seconds.
 
     soxi -D in.wav
 
-# Convert mp3/wav to raw (SHOUT requires these exact parameters)
+# Conversion
+
+## mp3/wav to raw (SHOUT requires these exact parameters)
 
     sox in.wav -c 1 -r 16000 --bits 16 --endian little out.raw
 
-# Convert mp3 to wav and vica-versa
+## mp3 to wav and vica-versa
 
     ffmpeg -i in.mp3 out.wav
 
