@@ -30,7 +30,7 @@ Florian Schiel from the IPS suggested to use '-t raw', since for some
 reason sox does not bring together sph and a-law.
 And indeed -- this gives a nist which can be further processed by sox:
 
-   sox -t raw -e a-law -r 8000 in.sph out.sph
+    sox -t raw -e a-law -r 8000 in.sph out.sph
 
 The shortcoming: this just works if you know the sampling rate beforehand,
 since for 'raw' no header is assumed to look it up.
