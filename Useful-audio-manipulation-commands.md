@@ -22,17 +22,15 @@ This works for mp3 too. The output is in seconds.
 
     ffmpeg -i in.mp3 out.wav
 
-# .sph: a-law to u-law
+# .sph: a-law to u-law (by Uwe)
 
-Letter from Uwe:
-
-> Florian Schiel from the IPS suggested to use '-t raw', since for some
+Florian Schiel from the IPS suggested to use '-t raw', since for some
 reason sox does not bring together sph and a-law.
-> And indeed -- this gives a nist which can be further processed by sox:
+And indeed -- this gives a nist which can be further processed by sox:
 
 `sox -t raw -e a-law -r 8000 in.sph out.sph`
 
-> The shortcoming: this just works if you know the sampling rate beforehand,
+The shortcoming: this just works if you know the sampling rate beforehand,
 since for 'raw' no header is assumed to look it up.
 For your example file it's 8000 Hz (I looked it up in Praat). But maybe
 this points somewhat into the right direction.
