@@ -40,4 +40,4 @@ this points somewhat into the right direction.
 to complete the picture (still assuming that sample rate is known).
 This is how to convert unprocessable sph to wav:
 
-  sox -t raw -e a-law -r 8000 in.sph out.wav trim 1024s
+    sox -t raw -e a-law -r 8000 in.sph out.wav trim 1024s
