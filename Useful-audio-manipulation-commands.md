@@ -16,7 +16,9 @@ This works for mp3 too. The output is in seconds.
 
 # Conversion
 
-## mp3/wav to raw (SHOUT requires these exact parameters)
+## mp3/wav to raw
+
+(SHOUT requires these exact parameters)
 
     sox in.wav -c 1 -r 16000 --bits 16 --endian little out.raw
 
