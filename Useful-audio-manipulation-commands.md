@@ -43,3 +43,14 @@ to complete the picture (still assuming that sample rate is known).
 This is how to convert unprocessable sph to wav:
 
     sox -t raw -e a-law -r 8000 in.sph out.wav trim 1024s
+
+### header problem and solution
+
+The header might be interpreted as part of the signal and thus be
+contained as some audible burst.
+the length of the nist header is dynamic. Thus one should try something like
+
+```
+HeadBytes=$(head -n 2 in.nist | tail -n +2)
+sox -t raw -e a-law -r 8000 in.nist out.wav trim ${HeadBytes}s
+```
