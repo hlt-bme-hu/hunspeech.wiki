@@ -21,6 +21,7 @@
 * https://pypi.python.org/pypi/bob.bio.spear
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
   * [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
+    * some of the binaries are 32-bit
 * http://lium.univ-lemans.fr/sidekit/
   * Compatibilities: ALIZE, BOSARIS, HTK, LIBSVM
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
