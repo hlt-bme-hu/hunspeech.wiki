@@ -48,7 +48,7 @@ This page is about the python2 package bob.bio.spear that implements iVectors i.
 
 * mailing list https://groups.google.com/forum/#!forum/bob-devel
 
-# bob
+# [bob](http://idiap.github.io/bob/)
 
 ## [tutor](https://github.com/idiap/bob/wiki/Tutorials)
 
