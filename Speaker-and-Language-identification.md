@@ -19,7 +19,7 @@
       * http://kaldi-asr.org/doc/io_tut.html
       * http://kaldi-asr.org/doc/data_prep.html
   * speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
-* https://pypi.python.org/pypi/bob.bio.spear
+* bob: [gmm](https://pythonhosted.org/bob.bio.gmm/), [bio](https://pypi.python.org/pypi/bob.bio.spear)
 * [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
   * [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
     * some of the binaries are 32-bit
