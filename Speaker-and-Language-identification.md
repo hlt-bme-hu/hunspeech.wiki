@@ -9,6 +9,10 @@
 
 # tool
 
+* posts with lists of tools:
+  * [quora](https://www.quora.com/What-are-some-speaker-recognition-toolkits)
+  * [researchgate](https://www.researchgate.net/post/Can_someone_introduce_me_to_i_vector_approach_for_speaker_recognition)
+
 |                                                                      |             | con            |
 |----------------------------------------------------------------------|-------------|----------------|
 | [bob](http://idiap.github.io/bob/)                                   | python      |                |
@@ -19,34 +23,31 @@
 | [ALIZE](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)      | C++         | 2011           |
 | [MSR](https://www.microsoft.com/en-us/download/details.aspx?id=52279) | matlab      | no distribute  |
 
-* posts with lists of tools:
-  * [quora](https://www.quora.com/What-are-some-speaker-recognition-toolkits)
-  * [researchgate](https://www.researchgate.net/post/Can_someone_introduce_me_to_i_vector_approach_for_speaker_recognition)
+* [bob](http://idiap.github.io/bob/)
+  * packages
+    * gmm: [github](https://github.com/bioidiap/bob.bio.gmm), https://pythonhosted.org/bob.bio.gmm/
+    * [bio](https://pypi.python.org/pypi/bob.bio.spear)
+  * installed on all Weasley servers
+  * mailing list https://groups.google.com/forum/#!forum/bob-devel
+  * see the section bellow as well
 * [kaldi-ivector](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
   * tutor
     * http://kaldi-asr.org/doc/tutorial.html, especially
       * http://kaldi-asr.org/doc/io_tut.html
       * http://kaldi-asr.org/doc/data_prep.html
   * speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
-* bob
-  * gmm: [github](https://github.com/bioidiap/bob.bio.gmm), https://pythonhosted.org/bob.bio.gmm/
-  * [bio](https://pypi.python.org/pypi/bob.bio.spear)
-* alize [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
-    * some of the binaries are 32-bit
+* [HTK](http://htk.eng.cam.ac.uk/)
+* [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
 * sidekit
   * tutorial under construction e.g. http://lium.univ-lemans.fr/sidekit/tutorial/ubmTraining.html
   * Compatibilities: ALIZE, BOSARIS, HTK, LIBSVM
-* [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
-* [HTK](http://htk.eng.cam.ac.uk/)
+* alize [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
+    * some of the binaries are 32-bit
 * [MSR Identity Toolbox (With Binaries), matlab](https://www.microsoft.com/en-us/download/details.aspx?id=52279)
   * you may not distribute the software or derivative works in any form
   * it can also be used for other speech related applications such as language, dialect, and accent identification
   * entire toolbox (Matlab sources, documentation, and windows executables)
   * Seyed Omid Sadjadi, Malcolm Slaney, and Larry Heck, MSR Identity Toolbox v1.0: A MATLAB Toolbox for Speaker-Recognition Research, in Speech and Language Processing Technical Committee Newsletter, IEEE, November 2013
-
-This page is about the python2 package bob.bio.spear that implements iVectors i.a. that are mainstream both in speaker and language recognition. The package is installed on all Weasley servers.
-
-* mailing list https://groups.google.com/forum/#!forum/bob-devel
 
 # [bob](http://idiap.github.io/bob/)
 
@@ -63,7 +64,7 @@ This page is about the python2 package bob.bio.spear that implements iVectors i.
 
 following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) Version or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
 
-## baselines
+### baselines
 
 * Setting up your Database
   * [installation.html#databases](https://pythonhosted.org/bob.bio.base/installation.html#databases) `~/.bob_bio_databases.txt` should be `[YOUR_VOXFORGE_WAV_DIRECTORY] = /mnt/store/hlt/Speech/VoxForge/bob.bio.spear`
@@ -77,7 +78,7 @@ following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/in
   * [Evaluation Results](http://pythonhosted.org/bob.bio.spear/baselines.html#evaluation-results)
   * Experiments on different databases
 
-## [experiments](https://pythonhosted.org/bob.bio.base/experiments.html)
+### [experiments](https://pythonhosted.org/bob.bio.base/experiments.html)
 
 * [Biometric](https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-experiments)
   * Running in Parallel TODO. Two descriptions: [long](https://pythonhosted.org/bob.bio.base/experiments.html#running-in-parallel) [short](http://pythonhosted.org/bob.bio.spear/baselines.html#running-in-parallel)
@@ -89,7 +90,7 @@ following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/in
     * Unsuccessful Preprocessing
 * [evaluate](https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-evaluate)
 
-#Kaldi
+# Kaldi
 
 ## Why Kaldi?
 
