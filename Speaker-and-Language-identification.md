@@ -68,7 +68,8 @@
   * Voxforge
     * transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
     * https://github.com/bioidiap/bob.db.voxforge
-    * `~/.bob_bio_databases.txt` should contain 
+
+`~/.bob_bio_databases.txt` should contain 
 
     [YOUR_VOXFORGE_WAV_DIRECTORY] = /mnt/store/hlt/Speech/VoxForge/bob.bio.spear
 
