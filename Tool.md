@@ -27,24 +27,3 @@
   * big software pack written in Java by a French group
   * last updated in 2013, that is not a good sign
   * optimized for broadcast data
-
-#speech recognition
-##Kaldi
-### Why Kaldi?
-
-Among existing speech tools, Kaldi seems to be the best choice
-* it performs best in Gaida et al (2014) who compare it to HTK (in association with the decoders HDecode and Julius) and CMU Sphinx (with the decoders pockets phinx and Sphinx-4). HTK is mentioned in the Kaldi documentation as a serious alternative.
-* it is C++ (the others are in C or seem to be mixed)
-
-
-### How to get Kaldi?
-
-* After the sourceforge outage, the official site of Kaldi is http://kaldi-asr.org/ with the conde hosted at https://github.com/kaldi-asr/kaldi 
-* Software required to install and run Kaldi: http://kaldi-asr.org/doc/dependencies.html
-
-## neural
-
-* http://www.cs.cmu.edu/~ymiao/kaldipdnn.html
-* http://kaldi-asr.org/doc/dnn.html
-* nnet3
-* I don't know what the relation between these is
