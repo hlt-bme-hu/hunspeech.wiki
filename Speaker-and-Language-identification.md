@@ -63,11 +63,12 @@
 ## bob.bio.db Setting up your Database
 
 * [Databases that Implement the Database Interface](https://pythonhosted.org/bob.db.verification.utils/implemented.html#speaker-recognition-databases)
-      * MOBIO
-      * NIST SRE 2012 Database
-      * Voxforge https://github.com/bioidiap/bob.db.voxforge `/mnt/store/hlt/Speech/**VoxForge**/`, transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
-
-`~/.bob_bio_databases.txt` should contain 
+  * MOBIO http://pythonhosted.org/bob.db.mobio/
+  * NIST SRE 2012 Database
+  * Voxforge
+    * transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
+    * https://github.com/bioidiap/bob.db.voxforge
+    * `~/.bob_bio_databases.txt` should contain 
 
     [YOUR_VOXFORGE_WAV_DIRECTORY] = /mnt/store/hlt/Speech/VoxForge/bob.bio.spear
 
