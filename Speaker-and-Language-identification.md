@@ -12,6 +12,7 @@
 * posts with lists of tools:
   * [quora](https://www.quora.com/What-are-some-speaker-recognition-toolkits)
   * [researchgate](https://www.researchgate.net/post/Can_someone_introduce_me_to_i_vector_approach_for_speaker_recognition)
+* [kaldi](https://github.com/idiap/kaldi)
 * [kaldi-ivector](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
   * tutor
     * http://kaldi-asr.org/doc/tutorial.html, especially
