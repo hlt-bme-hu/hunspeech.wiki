@@ -48,7 +48,18 @@ This page is about the python2 package bob.bio.spear that implements iVectors i.
 
 * mailing list https://groups.google.com/forum/#!forum/bob-devel
 
-# bob.bio.spear
+# bob
+
+## [tutor](https://github.com/idiap/bob/wiki/Tutorials)
+
+* audio processing
+  * https://github.com/idiap/bob/wiki/Tutorials#audio-signals HDF5, wav
+  * Audio Processing User's Guide of bob.ap
+* machine learning: Total Variability modeling ... is implemented in bob.learn.em. A nice introduction into these techniques can be found [there]
+* [database interfaces](https://github.com/idiap/bob/wiki/Tutorials#database-interfaces)
+* evaluate error of classification: Methods in the bob.measure module can be used
+
+## bio.spear
 
 following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) Version or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
 
