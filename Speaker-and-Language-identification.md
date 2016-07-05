@@ -24,6 +24,7 @@
     * some of the binaries are 32-bit
 * [sidekit](http://lium.univ-lemans.fr/sidekit/)
   * python
+  * tutorial under construction e.g. http://lium.univ-lemans.fr/sidekit/tutorial/ubmTraining.html
   * Compatibilities: ALIZE, BOSARIS, HTK, LIBSVM
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
 * HTK
