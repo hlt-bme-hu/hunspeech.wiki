@@ -27,7 +27,7 @@
   * tutorial under construction e.g. http://lium.univ-lemans.fr/sidekit/tutorial/ubmTraining.html
   * Compatibilities: ALIZE, BOSARIS, HTK, LIBSVM
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
-* [HTK](htk.eng.cam.ac.uk/)
+* [HTK](http://htk.eng.cam.ac.uk/)
 * [MSR Identity Toolbox (With Binaries), matlab](https://www.microsoft.com/en-us/download/details.aspx?id=52279)
   * you may not distribute the software or derivative works in any form
   * it can also be used for other speech related applications such as language, dialect, and accent identification
