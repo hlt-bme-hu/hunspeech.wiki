@@ -12,6 +12,9 @@
 * posts with lists of tools:
   * [quora](https://www.quora.com/What-are-some-speaker-recognition-toolkits)
   * [researchgate](https://www.researchgate.net/post/Can_someone_introduce_me_to_i_vector_approach_for_speaker_recognition)
+* tools not in the table
+  * [GMM speaker identification in matlab](https://github.com/codyaray/speaker-recognition)
+  * [Speaker recognition in Java](https://github.com/amaurycrickx/recognito)
 
 |                                                                      |             | con            |
 |----------------------------------------------------------------------|-------------|----------------|
@@ -51,7 +54,10 @@
 
 # [bob](http://idiap.github.io/bob/)
 
-* custom database https://groups.google.com/forum/#!topic/bob-devel/e4kNR-WCTQE
+## custom database
+
+* https://groups.google.com/forum/#!topic/bob-devel/e4kNR-WCTQE
+* the configuration file works as command line option as well. This is well documented in bob.bio.base
 
 ## [tutor](https://github.com/idiap/bob/wiki/Tutorials)
 
