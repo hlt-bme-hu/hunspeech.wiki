@@ -67,7 +67,9 @@
       * NIST SRE 2012 Database
       * Voxforge https://github.com/bioidiap/bob.db.voxforge `/mnt/store/hlt/Speech/**VoxForge**/`, transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
 
-`~/.bob_bio_databases.txt` should contain ````[YOUR_VOXFORGE_WAV_DIRECTORY] = /mnt/store/hlt/Speech/VoxForge/bob.bio.spear```
+`~/.bob_bio_databases.txt` should contain 
+
+    [YOUR_VOXFORGE_WAV_DIRECTORY] = /mnt/store/hlt/Speech/VoxForge/bob.bio.spear
 
 ## bob.bio.spear
 
