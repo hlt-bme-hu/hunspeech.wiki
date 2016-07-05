@@ -60,18 +60,20 @@
 * [database interfaces](https://github.com/idiap/bob/wiki/Tutorials#database-interfaces)
 * evaluate error of classification: Methods in the bob.measure module can be used
 
-## bio.spear
+## bob.bio.db Setting up your Database
 
-following the structure of the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) Version or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
-
-### baselines
-
-* Setting up your Database
   * [installation.html#databases](https://pythonhosted.org/bob.bio.base/installation.html#databases) `~/.bob_bio_databases.txt` should be `[YOUR_VOXFORGE_WAV_DIRECTORY] = /mnt/store/hlt/Speech/VoxForge/bob.bio.spear`
     * [Databases that Implement the Database Interface](https://pythonhosted.org/bob.db.verification.utils/implemented.html#speaker-recognition-databases)
       * MOBIO
       * NIST SRE 2012 Database
       * Voxforge https://github.com/bioidiap/bob.db.voxforge `/mnt/store/hlt/Speech/**VoxForge**/`, transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
+
+## bob.bio.spear
+
+the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
+
+### baselines
+
 * [Running Baseline Experiments](http://pythonhosted.org/bob.bio.spear/baselines.html#running-baseline-experiments)
 `ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify`
 * [The Algorithms](http://pythonhosted.org/bob.bio.spear/baselines.html#the-algorithms)
