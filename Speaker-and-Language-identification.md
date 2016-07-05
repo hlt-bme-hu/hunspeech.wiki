@@ -51,6 +51,8 @@
 
 # [bob](http://idiap.github.io/bob/)
 
+* custom database https://groups.google.com/forum/#!topic/bob-devel/e4kNR-WCTQE
+
 ## [tutor](https://github.com/idiap/bob/wiki/Tutorials)
 
 * audio processing
