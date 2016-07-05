@@ -17,7 +17,7 @@
 | [CMU-Sphinx](http://cmusphinx.sourceforge.net/)                      | C, Java,... | for developers |
 | [sidekit](http://lium.univ-lemans.fr/sidekit/)                       | python      | 2014           |
 | [ALIZE](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)      | C++         | 2011           |
-| MSR](https://www.microsoft.com/en-us/download/details.aspx?id=52279) | matlab      | no distribute  |
+| [MSR](https://www.microsoft.com/en-us/download/details.aspx?id=52279) | matlab      | no distribute  |
 
 * posts with lists of tools:
   * [quora](https://www.quora.com/What-are-some-speaker-recognition-toolkits)
