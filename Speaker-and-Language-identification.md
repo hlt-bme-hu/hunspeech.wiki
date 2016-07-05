@@ -67,7 +67,8 @@
   * NIST SRE 2012 Database
   * Voxforge [pythonhosted](http://pythonhosted.org/bob.db.voxforge/) github](https://github.com/bioidiap/bob.db.voxforge)
   * transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
-  * `~/.bob_bio_databases.txt` should contain 
+
+`~/.bob_bio_databases.txt` should contain 
 
     [YOUR_VOXFORGE_WAV_DIRECTORY] = /mnt/store/hlt/Speech/VoxForge/bob.bio.spear
 
