@@ -9,22 +9,31 @@
 
 # tool
 
+|                                                                      |             | con            |
+|----------------------------------------------------------------------|-------------|----------------|
+| [bob](http://idiap.github.io/bob/)                                   | python      |                |
+| [kaldi](https://github.com/idiap/kaldi)                              | C++         |                |
+| [HTK](http://htk.eng.cam.ac.uk/)                                     | C           |                |
+| [CMU-Sphinx](http://cmusphinx.sourceforge.net/)                      | C, Java,... | for developers |
+| [sidekit](http://lium.univ-lemans.fr/sidekit/)                       | python      | 2014           |
+| [ALIZE](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)      | C++         | 2011           |
+| MSR](https://www.microsoft.com/en-us/download/details.aspx?id=52279) | matlab      | no distribute  |
+
 * posts with lists of tools:
   * [quora](https://www.quora.com/What-are-some-speaker-recognition-toolkits)
   * [researchgate](https://www.researchgate.net/post/Can_someone_introduce_me_to_i_vector_approach_for_speaker_recognition)
-* [kaldi](https://github.com/idiap/kaldi)
 * [kaldi-ivector](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
   * tutor
     * http://kaldi-asr.org/doc/tutorial.html, especially
       * http://kaldi-asr.org/doc/io_tut.html
       * http://kaldi-asr.org/doc/data_prep.html
   * speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
-* bob: gmm ([github](https://github.com/bioidiap/bob.bio.gmm), https://pythonhosted.org/bob.bio.gmm/), [bio](https://pypi.python.org/pypi/bob.bio.spear)
-* [alize](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)
-  * [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
+* bob
+  * gmm: [github](https://github.com/bioidiap/bob.bio.gmm), https://pythonhosted.org/bob.bio.gmm/
+  * [bio](https://pypi.python.org/pypi/bob.bio.spear)
+* alize [ivector tutor](https://github.com/dxmtb/speaker-verification-with-style/tree/master/ivector-system)
     * some of the binaries are 32-bit
-* [sidekit](http://lium.univ-lemans.fr/sidekit/)
-  * python
+* sidekit
   * tutorial under construction e.g. http://lium.univ-lemans.fr/sidekit/tutorial/ubmTraining.html
   * Compatibilities: ALIZE, BOSARIS, HTK, LIBSVM
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
