@@ -57,7 +57,10 @@
 ## custom database
 
 * https://groups.google.com/forum/#!topic/bob-devel/e4kNR-WCTQE
-* the configuration file works as command line option as well. This is well documented in bob.bio.base
+* the configuration file works as command line option as well. This is documented in bob.bio.base
+* http://pythonhosted.org/bob.db.verification.filelist/guide.html
+* [three different options](http://pythonhosted.org/bob.bio.base/more.html#running-experiments-part-ii)
+* [configuration files or resources](http://pythonhosted.org/bob.bio.base/implementation.html#configuration-files)
 
 ## [tutor](https://github.com/idiap/bob/wiki/Tutorials)
 
