@@ -62,6 +62,7 @@
 * [three different options](http://pythonhosted.org/bob.bio.base/more.html#running-experiments-part-ii)
 * [configuration files or resources](http://pythonhosted.org/bob.bio.base/implementation.html#configuration-files)
 * In most protocols of most databases, all models are compared with all probe files and, hence, the model_id is ignored in bob.db.verification.utils.Database.probe_files().
+* Several databases inside Bob provide a special subset of the training set that is used for ... ZT score normalization as described in Roland Auckenthaler, Michael Carey, Harvey Lloyd-Thomas _Score Normalization for Text-Independent Speaker Verification Systems_, Digital Signal Processing, Pages 42-54, 2000,
 
 ## [tutor](https://github.com/idiap/bob/wiki/Tutorials)
 
