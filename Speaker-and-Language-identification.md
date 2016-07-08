@@ -24,12 +24,7 @@
 | [MSR](https://www.microsoft.com/en-us/download/details.aspx?id=52279) | matlab      | no distribute  |
 
 * [bob](http://idiap.github.io/bob/) -- see the section bellow
-* [kaldi-ivector](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
-  * tutor
-    * http://kaldi-asr.org/doc/tutorial.html, especially
-      * http://kaldi-asr.org/doc/io_tut.html
-      * http://kaldi-asr.org/doc/data_prep.html
-  * speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
+* kaldi: see section below
 * [HTK](http://htk.eng.cam.ac.uk/)
 * [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
 * sidekit
@@ -115,26 +110,35 @@ Among existing speech tools, Kaldi seems to be the best choice
 * it performs best in Gaida et al (2014) who compare it to HTK (in association with the decoders HDecode and Julius) and CMU Sphinx (with the decoders pockets phinx and Sphinx-4). HTK is mentioned in the Kaldi documentation as a serious alternative.
 * it is C++ (the others are in C or seem to be mixed)
 
-### installation
+## tutor
+  * http://kaldi-asr.org/doc/tutorial.html, especially
+    * http://kaldi-asr.org/doc/io_tut.html
+    * http://kaldi-asr.org/doc/data_prep.html
+
+## installation
 
 * official site of Kaldi is http://kaldi-asr.org/
 * code https://github.com/kaldi-asr/kaldi 
 * Software required to install and run Kaldi: http://kaldi-asr.org/doc/dependencies.html
 
-## neural
+## kaldi-ivector
+
+* [repo](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
+
+* speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
+
+## neural speech recognition 
 
 * http://www.cs.cmu.edu/~ymiao/kaldipdnn.html
 * http://kaldi-asr.org/doc/dnn.html
 * nnet3
 * I don't know what the relation between these is
 
-# Attic
-
-## shifted delta cepstra (SDC) in matlab
+# shifted delta cepstra (SDC) in matlab
 
 <a href="http://www.mathworks.com/matlabcentral/fileexchange/31478-shifted-delta-coefficients--sdc--computation-from-mel-frequency-cepstral-coefficients--mfcc-" target="_blank">SDC</a> based on the <a href="http://www.ee.ic.ac.uk/hp/staff/dmb/voicebox/voicebox.html" target="_blank">VOICEBOX</a> Speech Processing Toolbox for MATLAB
 
-## Bibliography
+# Bibliography
 
 * Bing Jiang, Yan Song, Si Wei, Jun-Hua Liu at al (2014) Deep Bottleneck Features for Spoken Language Identification
 
