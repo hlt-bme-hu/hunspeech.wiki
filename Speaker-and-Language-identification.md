@@ -1,8 +1,13 @@
 * [Odyssey:](http://www.speakerodyssey.com/) The Speaker and Language Recognition Workshop
 * NIST 2015 Language Recognition i-Vector Machine Learning Challenge [page 1](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [page 2](https://ivectorchallenge.nist.gov/)
-* bib
-  * D. Martinez, Oldricht Plchot, Lukas Burget, Ondrej Glembek and Pavel Matejka (Interspeech, 2011) Language Recognition in iVectors Space
-  * seminal paper (behind paywall): Dehak et al.: Front-End Factor Analysis for Speaker Verification (2011) http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5545402
+
+# bib
+
+* iVector, seminal paper (behind paywall): 
+Dehak et al.: [Front-End Factor Analysis for Speaker Verification (2011)](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5545402)
+* more readable: D. Martinez, Oldricht Plchot, Lukas Burget, Ondrej Glembek and Pavel Matejka (Interspeech, 2011) Language Recognition in iVectors Space
+* Najim Dehak, Pedro A. Torres-Carrasquillo, Douglas Reynolds, Reda Dehak (2011) 
+_**Language** recognition via ivectors and dimensionality reduction_ 
 
 # tool
 
