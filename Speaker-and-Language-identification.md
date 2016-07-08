@@ -53,8 +53,9 @@
   * https://github.com/idiap/bob/wiki/Tutorials#audio-signals HDF5, wav
   * Audio Processing User's Guide of bob.ap
 * machine learning: Total Variability modeling ... is implemented in bob.learn.em. A nice introduction into these techniques can be found [there]
-* [Experiment design in general](https://pypi.python.org/pypi/bob.spear/1.1.2). 
-See the database section below as well
+* [Experiment design in general](https://pypi.python.org/pypi/bob.spear/1.1.2)
+  * In most protocols of most databases, all models are compared with all probe files and, hence, the model_id is ignored in bob.db.verification.utils.Database.probe_files().
+  * Several databases inside Bob provide _a special subset of the training set_ for **ZT score normalization** as described in Roland Auckenthaler, Michael Carey, Harvey Lloyd-Thomas (2000) _Score Normalization for Text-Independent Speaker Verification Systems_, Digital Signal Processing
 * evaluate error of classification: Methods in the bob.measure module can be used
 
 ## database
@@ -76,12 +77,9 @@ See the database section below as well
 ### custom
 
 * https://groups.google.com/forum/#!topic/bob-devel/e4kNR-WCTQE
-* the configuration file works as command line option as well. This is documented in bob.bio.base
+* the [configuration file](http://pythonhosted.org/bob.bio.base/implementation.html#configuration-files) works as command line option as well. This is documented in bob.bio.base
 * http://pythonhosted.org/bob.db.verification.filelist/guide.html
 * [three different options](http://pythonhosted.org/bob.bio.base/more.html#running-experiments-part-ii)
-* [configuration files or resources](http://pythonhosted.org/bob.bio.base/implementation.html#configuration-files)
-* In most protocols of most databases, all models are compared with all probe files and, hence, the model_id is ignored in bob.db.verification.utils.Database.probe_files().
-* Several databases inside Bob provide _a special subset of the training set_ for **ZT score normalization** as described in Roland Auckenthaler, Michael Carey, Harvey Lloyd-Thomas _Score Normalization for Text-Independent Speaker Verification Systems_, Digital Signal Processing, Pages 42-54, 2000,
 
 ## bob.bio.spear
 
