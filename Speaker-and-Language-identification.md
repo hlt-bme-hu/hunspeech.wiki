@@ -85,7 +85,7 @@
 
 the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
 
-### baselines(http://pythonhosted.org/bob.bio.spear/baselines.html)
+### [baselines](http://pythonhosted.org/bob.bio.spear/baselines.html)
 
 * [Running Baseline Experiments](http://pythonhosted.org/bob.bio.spear/baselines.html#running-baseline-experiments)
 
