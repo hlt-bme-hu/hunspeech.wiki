@@ -83,26 +83,23 @@
 * http://pythonhosted.org/bob.db.verification.filelist/guide.html
 * [three different options](http://pythonhosted.org/bob.bio.base/more.html#running-experiments-part-ii)
 
-### [baselines](http://pythonhosted.org/bob.bio.spear/baselines.html)
-
-* [Running Baseline Experiments](http://pythonhosted.org/bob.bio.spear/baselines.html#running-baseline-experiments)
+## baseline experiments
 
 ```bash
 makrai@ron:~$ source ~/tool/python/venv/bin/activate
 (venv)makrai@ron:~$ time python -m bob.bio.base.script.verify -d voxforge -p energy-2gauss -e mfcc-60 -a ivec-plda-voxforge -s /mnt/store/makrai/project/speech/data/spear/ -L
 ```
 
-### [bob.bio.base/experiments.html](https://pythonhosted.org/bob.bio.base/experiments.html)
-
-* [Biometric](https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-experiments)
-  * Running in Parallel TODO. Two descriptions: [long](https://pythonhosted.org/bob.bio.base/experiments.html#running-in-parallel) [short](http://pythonhosted.org/bob.bio.spear/baselines.html#running-in-parallel)
-  * Command Line Options to change Default Behavior
+* [bob.bio.spear/baselines](http://pythonhosted.org/bob.bio.spear/baselines.html)
+* [bob.bio.base/experiments](https://pythonhosted.org/bob.bio.base/experiments.html)
+* Running in Parallel 
+  * [base, long](https://pythonhosted.org/bob.bio.base/experiments.html#running-in-parallel) 
+  * [spear, short](http://pythonhosted.org/bob.bio.spear/baselines.html#running-in-parallel)
+* Command Line Options to change Default Behavior
     * Re-using Parts of Experiments
     * Database-dependent Arguments: development and evaluation set; ZT score normalization
-  * Other Arguments
     * Calibration: training the score calibration on the scores of the 'dev' group and execute it to all available groups
     * Unsuccessful Preprocessing
-* [evaluate](https://pythonhosted.org/bob.bio.base/experiments.html#bob-bio-base-evaluate)
 
 # Kaldi
 
