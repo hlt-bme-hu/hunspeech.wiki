@@ -63,7 +63,7 @@
 * [overview](https://pypi.python.org/pypi/bob.spear/1.1.2)
 * 6. **Model** Enrollment. Model enrollment defines the stage, where several (projected or compensated) features of one identity are used to enroll the model for that identity. In the easiest case, the features are simply averaged, and the average feature is used as a model.
 * 7. Scoring. In the final scoring stage, the models are compared to **probe** features and a similarity score is computed for each pair of model and probe. (In most protocols of most databases, all models are compared with all probe files and, hence, the model_id is ignored in bob.db.verification.utils.Database.probe_files().) Some of the models (the so-called **T-Norm-Model**) and some of the probe features (so-called **Z-Norm-probe-features**) are split up, so they can be used to normalize the scores later on. (ZT score normalization is described in Roland Auckenthaler, Michael Carey, Harvey Lloyd-Thomas (2000) _Score Normalization for Text-Independent Speaker Verification Systems_)
-* 8. Fusion. The fusion of scores from different systems is done using logistic regression that should be trained normally on the development scores.
+* 8. Fusion. The fusion of scores from different systems is done using logistic regression that should be trained normally on the **development** scores.
 
 ## database
 
