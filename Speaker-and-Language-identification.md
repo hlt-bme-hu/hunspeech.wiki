@@ -53,8 +53,8 @@
   * https://github.com/idiap/bob/wiki/Tutorials#audio-signals HDF5, wav
   * Audio Processing User's Guide of bob.ap
 * machine learning: Total Variability modeling ... is implemented in
-  * [bob.learn.em](https://github.com/bioidiap/bob.learn.em) with a nice introduction into these techniques
-  * bob.bio.gmm: [repo](https://github.com/bioidiap/bob.bio.gmm), [documentation](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.gmm/master/index.html). This documentation is still under development.
+  * deprecated? [bob.learn.em](https://github.com/bioidiap/bob.learn.em) with a nice introduction into these techniques
+  * now bob.bio.gmm: [repo](https://github.com/bioidiap/bob.bio.gmm), [documentation](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.gmm/master/index.html). This documentation is still under development.
 * bob.bio.spear: [repo](https://github.com/bioidiap/bob.bio.spear), the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
 * experiment design: see section below
 * evaluate error of classification: Methods in the bob.measure module can be used
