@@ -52,7 +52,7 @@
 * audio processing
   * https://github.com/idiap/bob/wiki/Tutorials#audio-signals HDF5, wav
   * Audio Processing User's Guide of bob.ap
-* machine learning: Total Variability modeling ... is implemented in bob.learn.em. A nice introduction into these techniques can be found [there]
+* machine learning: Total Variability modeling ... is implemented in [bob.learn.em](https://github.com/bioidiap/bob.learn.em). A nice introduction into these techniques can be found [there]
 * bob.bio.spear
   * the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
   * [Experiment design in general](https://pypi.python.org/pypi/bob.spear/1.1.2)
