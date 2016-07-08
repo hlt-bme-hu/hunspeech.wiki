@@ -49,12 +49,12 @@
 
 ## [tutor](https://github.com/idiap/bob/wiki/Tutorials)
 
-* [Experiment design in general](https://pypi.python.org/pypi/bob.spear/1.1.2)
 * audio processing
   * https://github.com/idiap/bob/wiki/Tutorials#audio-signals HDF5, wav
   * Audio Processing User's Guide of bob.ap
 * machine learning: Total Variability modeling ... is implemented in bob.learn.em. A nice introduction into these techniques can be found [there]
-* database: see section below
+* [Experiment design in general](https://pypi.python.org/pypi/bob.spear/1.1.2). 
+See the database section below as well
 * evaluate error of classification: Methods in the bob.measure module can be used
 
 ## database
