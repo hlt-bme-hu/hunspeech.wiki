@@ -67,6 +67,8 @@
 
 ## bob.bio.base ([repo](https://github.com/bioidiap/bob.bio.base), [documentation](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.base/master/index.html))
 
+Running Biometric Recognition Experiments
+
 ## database
 
 * [database interfaces](https://github.com/idiap/bob/wiki/Tutorials#database-interfaces)
@@ -97,16 +99,19 @@ makrai@ron:~$ source ~/tool/python/venv/bin/activate
 (venv)makrai@ron:~$ time python -m bob.bio.base.script.verify -d voxforge -p energy-2gauss -e mfcc-60 -a ivec-plda-voxforge -s /mnt/store/makrai/project/speech/data/spear/ -L
 ```
 
-* [bob.bio.base](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.base/master/index.html)/experiments
+* [bob.bio.base/experiments](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.base/master/experiments.html)/experiments
 * [bob.bio.spear/baselines](http://pythonhosted.org/bob.bio.spear/baselines.html)
 * Running in Parallel 
   * [base, long](https://pythonhosted.org/bob.bio.base/experiments.html#running-in-parallel) 
   * [spear, short](http://pythonhosted.org/bob.bio.spear/baselines.html#running-in-parallel)
-* Command Line Options to change Default Behavior
+* bob.bio.base/experiments
+  * Command Line Options to change Default Behavior
     * Re-using Parts of Experiments
     * Database-dependent Arguments: development and evaluation set; ZT score normalization
     * Calibration: training the score calibration on the scores of the 'dev' group and execute it to all available groups
     * Unsuccessful Preprocessing
+  * [score-level-fusion](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.base/master/more.html#score-level-fusion-of-different-algorithms-on-the-same-database)
+  * Finding the Optimal Configuration with bin/grid_search.py
 
 # Kaldi
 
