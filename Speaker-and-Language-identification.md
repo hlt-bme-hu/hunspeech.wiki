@@ -55,10 +55,17 @@
 * machine learning: Total Variability modeling ... is implemented in [bob.learn.em](https://github.com/bioidiap/bob.learn.em). A nice introduction into these techniques can be found [there]
 * bob.bio.spear
   * the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
-  * [Experiment design in general](https://pypi.python.org/pypi/bob.spear/1.1.2)
-    * In most protocols of most databases, all models are compared with all probe files and, hence, the model_id is ignored in bob.db.verification.utils.Database.probe_files().
-    * Several databases inside Bob provide _a special subset of the training set_ for **ZT score normalization** as described in Roland Auckenthaler, Michael Carey, Harvey Lloyd-Thomas (2000) _Score Normalization for Text-Independent Speaker Verification Systems_, Digital Signal Processing
+* experiment design: see section below
 * evaluate error of classification: Methods in the bob.measure module can be used
+
+## experiment design 
+
+* overview](https://pypi.python.org/pypi/bob.spear/1.1.2)
+
+6. Model Enrollment. Model enrollment defines the stage, where several (projected or compensated) features of one identity are used to enroll the model for that identity. In the easiest case, the features are simply averaged, and the average feature is used as a model.
+7. Scoring. In the final scoring stage, the models are compared to probe features and a similarity score is computed for each pair of model and probe. Some of the models (the so-called T-Norm-Model) and some of the probe features (so-called Z-Norm-probe-features) are split up, so they can be used to normalize the scores later on.
+  * In most protocols of most databases, all models are compared with all probe files and, hence, the model_id is ignored in bob.db.verification.utils.Database.probe_files().
+  * Several databases inside Bob provide _a special subset of the training set_ for **ZT score normalization** as described in Roland Auckenthaler, Michael Carey, Harvey Lloyd-Thomas (2000) _Score Normalization for Text-Independent Speaker Verification Systems_, Digital Signal Processing
 
 ## database
 
