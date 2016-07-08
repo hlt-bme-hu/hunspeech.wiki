@@ -9,9 +9,6 @@
 * posts with lists of tools:
   * [quora](https://www.quora.com/What-are-some-speaker-recognition-toolkits)
   * [researchgate](https://www.researchgate.net/post/Can_someone_introduce_me_to_i_vector_approach_for_speaker_recognition)
-* tools not in the table
-  * [GMM speaker identification in matlab](https://github.com/codyaray/speaker-recognition)
-  * [Speaker recognition in Java](https://github.com/amaurycrickx/recognito)
 
 |                                                                      |             | con            |
 |----------------------------------------------------------------------|-------------|----------------|
@@ -22,6 +19,8 @@
 | [sidekit](http://lium.univ-lemans.fr/sidekit/)                       | python      | 2014           |
 | [ALIZE](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)      | C++         | 2011           |
 | [MSR](https://www.microsoft.com/en-us/download/details.aspx?id=52279) | matlab      | no distribute  |
+
+## table detailed
 
 * [bob](http://idiap.github.io/bob/) -- see the section bellow
 * kaldi: see section below
@@ -37,6 +36,11 @@
   * it can also be used for other speech related applications such as language, dialect, and accent identification
   * entire toolbox (Matlab sources, documentation, and windows executables)
   * Seyed Omid Sadjadi, Malcolm Slaney, and Larry Heck, MSR Identity Toolbox v1.0: A MATLAB Toolbox for Speaker-Recognition Research, in Speech and Language Processing Technical Committee Newsletter, IEEE, November 2013
+
+## not in the table
+
+* [GMM speaker identification in matlab](https://github.com/codyaray/speaker-recognition)
+* [Speaker recognition in Java](https://github.com/amaurycrickx/recognito)
 
 # [bob](http://idiap.github.io/bob/)
 
