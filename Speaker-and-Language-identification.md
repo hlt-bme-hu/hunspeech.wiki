@@ -85,12 +85,14 @@
 
 the [Stable](http://pythonhosted.org/bob.bio.spear/index.html) or the [Latest](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.spear/master/index.html) Version of the documentation
 
-### baselines
+### baselines(http://pythonhosted.org/bob.bio.spear/baselines.html)
 
 * [Running Baseline Experiments](http://pythonhosted.org/bob.bio.spear/baselines.html#running-baseline-experiments)
-`ron:/usr/local/lib/python2.7/dist-packages$ python -m bob.bio.base.script.verify`
-* [The Algorithms](http://pythonhosted.org/bob.bio.spear/baselines.html#the-algorithms)
-  * [Evaluation Results](http://pythonhosted.org/bob.bio.spear/baselines.html#evaluation-results)
+
+```bash
+makrai@ron:~$ source ~/tool/python/venv/bin/activate
+(venv)makrai@ron:~$ time python -m bob.bio.base.script.verify -d voxforge -p energy-2gauss -e mfcc-60 -a ivec-plda-voxforge -s /mnt/store/makrai/project/speech/data/spear/ -L
+```
 
 ### [bob.bio.base/experiments.html](https://pythonhosted.org/bob.bio.base/experiments.html)
 
