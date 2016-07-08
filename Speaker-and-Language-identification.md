@@ -84,7 +84,7 @@
 ### custom
 
 * https://groups.google.com/forum/#!topic/bob-devel/e4kNR-WCTQE
-* the [configuration file](http://pythonhosted.org/bob.bio.base/implementation.html#configuration-files) works as command line option as well. This is documented in bob.bio.base
+* the [configuration file](http://pythonhosted.org/bob.bio.base/implementation.html#configuration-files) works as command line option as well. This is documented in [bob.bio.base](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.base/master/index.html)
 * http://pythonhosted.org/bob.db.verification.filelist/guide.html
 * [three different options](http://pythonhosted.org/bob.bio.base/more.html#running-experiments-part-ii)
 
@@ -95,7 +95,7 @@ makrai@ron:~$ source ~/tool/python/venv/bin/activate
 (venv)makrai@ron:~$ time python -m bob.bio.base.script.verify -d voxforge -p energy-2gauss -e mfcc-60 -a ivec-plda-voxforge -s /mnt/store/makrai/project/speech/data/spear/ -L
 ```
 
-* [bob.bio.base/experiments](https://pythonhosted.org/bob.bio.base/experiments.html)
+* [bob.bio.base](https://www.idiap.ch/software/bob/docs/latest/bioidiap/bob.bio.base/master/index.html)/experiments
 * [bob.bio.spear/baselines](http://pythonhosted.org/bob.bio.spear/baselines.html)
 * Running in Parallel 
   * [base, long](https://pythonhosted.org/bob.bio.base/experiments.html#running-in-parallel) 
