@@ -95,8 +95,8 @@ makrai@ron:~$ source ~/tool/python/venv/bin/activate
 (venv)makrai@ron:~$ time python -m bob.bio.base.script.verify -d voxforge -p energy-2gauss -e mfcc-60 -a ivec-plda-voxforge -s /mnt/store/makrai/project/speech/data/spear/ -L
 ```
 
-* [bob.bio.spear/baselines](http://pythonhosted.org/bob.bio.spear/baselines.html)
 * [bob.bio.base/experiments](https://pythonhosted.org/bob.bio.base/experiments.html)
+* [bob.bio.spear/baselines](http://pythonhosted.org/bob.bio.spear/baselines.html)
 * Running in Parallel 
   * [base, long](https://pythonhosted.org/bob.bio.base/experiments.html#running-in-parallel) 
   * [spear, short](http://pythonhosted.org/bob.bio.spear/baselines.html#running-in-parallel)
