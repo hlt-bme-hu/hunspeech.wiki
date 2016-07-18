@@ -12,6 +12,5 @@
 * Fairly accurate (with 10-15 seconds of random mixed groups + some dialog with similar voices get grouped together)
 
 ## Réger Zita
-* RZ with a small child
 * 32 min
 * SAD is quite accurate, diarization is not usable
