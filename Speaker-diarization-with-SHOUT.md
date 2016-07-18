@@ -14,4 +14,4 @@
 # Evaluation on annotated data
 
 * Annotation is performed using Praat
-* Evaluation is performed using md_eval.pl (after converting Praat-Textgrid to RTTM format)
+* Evaluation is performed using md-eval-v12.pl (NIST MD-eval-v21 DER evaluation script, 2006), after converting Praat-Textgrid to RTTM format
