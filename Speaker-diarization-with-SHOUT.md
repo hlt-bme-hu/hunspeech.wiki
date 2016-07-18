@@ -13,5 +13,5 @@
 
 # Evaluation on annotated data
 
-## Annotation is performed using Praat
-## Evaluation is performed using md_eval.pl (after converting Praat-Textgrid to RTTM format)
+* Annotation is performed using Praat
+* Evaluation is performed using md_eval.pl (after converting Praat-Textgrid to RTTM format)
