@@ -93,7 +93,7 @@ Running Biometric Recognition Experiments
 ### implemented in bob.db
 
 * [Databases that Implement the Database Interface](https://pythonhosted.org/bob.db.verification.utils/implemented.html#speaker-recognition-databases)
-  * MOBIO [pythonhosted](http://pythonhosted.org/bob.db.mobio/) [github](https://github.com/bioidiap/bob.db.mobio)
+  * MOBIO -- bimodal (audio and video) -- [pythonhosted](http://pythonhosted.org/bob.db.mobio/) [github](https://github.com/bioidiap/bob.db.mobio)
   * NIST SRE 2012 Database [pythonhosted](http://pythonhosted.org/bob.db.nist_sre12/) [github](https://github.com/bioidiap/bob.db.nist_sre12)
   * Voxforge [pythonhosted](http://pythonhosted.org/bob.db.voxforge/) github](https://github.com/bioidiap/bob.db.voxforge)
     * transcribed speech for use with Free and  Open Source Speech Recognition Engines (on Linux, Windows and Mac)
