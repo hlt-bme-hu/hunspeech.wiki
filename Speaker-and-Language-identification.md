@@ -47,7 +47,7 @@ _**Language** recognition via ivectors and dimensionality reduction_
   * entire toolbox (Matlab sources, documentation, and windows executables)
   * Seyed Omid Sadjadi, Malcolm Slaney, and Larry Heck, MSR Identity Toolbox v1.0: A MATLAB Toolbox for Speaker-Recognition Research, in Speech and Language Processing Technical Committee Newsletter, IEEE, November 2013
 
-## not in the table
+## only speaker
 
 * [GMM speaker identification in matlab](https://github.com/codyaray/speaker-recognition)
 * [Speaker recognition in Java](https://github.com/amaurycrickx/recognito)
