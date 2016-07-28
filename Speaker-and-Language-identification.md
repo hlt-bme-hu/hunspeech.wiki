@@ -74,7 +74,7 @@ _**Language** recognition via ivectors and dimensionality reduction_
 [overview](https://pypi.python.org/pypi/bob.spear/1.1.2)
 
 1. Preprocessing (Voice Activity Detection)
-2  Feature Extraction
+2. Feature Extraction
 3. UBM Training and Projection (computation of sufficient statistics)
 4. Subspace Training and Projection (for ISV, JFA and I-Vector modeling)
 5. Conditioning and Compensation (for I-Vector modeling)
