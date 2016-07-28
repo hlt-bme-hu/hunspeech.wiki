@@ -26,14 +26,16 @@ _**Language** recognition via ivectors and dimensionality reduction_
 | [CMU-Sphinx](http://cmusphinx.sourceforge.net/)                      | C, Java,... | for developers |
 | [sidekit](http://lium.univ-lemans.fr/sidekit/)                       | python      | 2014           |
 | [ALIZE](http://www1.i2r.a-star.edu.sg/~alarcher/Softwares.html)      | C++         | 2011           |
-| [MSR](https://www.microsoft.com/en-us/download/details.aspx?id=52279) | matlab      | no distribute  |
+| [MSR](https://www.microsoft.com/en-us/download/details.aspx?id=52279) | matlab     | no distribute  |
 
 ## table detailed
 
 * [bob](http://idiap.github.io/bob/) -- see the section bellow
 * kaldi: see section below
 * [HTK](http://htk.eng.cam.ac.uk/)
-* [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial) -- not for researches
+* [CMU-Sphinx](http://cmusphinx.sourceforge.net/wiki/tutorial)
+  * langid by transcribing the signal and calculating a confidence measure
+  * not for researches
 * sidekit
   * tutorial under construction e.g. http://lium.univ-lemans.fr/sidekit/tutorial/ubmTraining.html
   * Compatibilities: ALIZE, BOSARIS, HTK, LIBSVM
