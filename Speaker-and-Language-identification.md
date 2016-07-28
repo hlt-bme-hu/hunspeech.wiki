@@ -71,7 +71,8 @@ _**Language** recognition via ivectors and dimensionality reduction_
 
 ## experiment design 
 
-[overview](https://pypi.python.org/pypi/bob.spear/1.1.2)
+* https://groups.google.com/forum/#!searchin/bob-devel/train$20devel$20eval/bob-devel/4XRsQjqYvX8/h3rE4_23_C4J
+* [overview](https://pypi.python.org/pypi/bob.spear/1.1.2)
 
 1. Preprocessing (Voice Activity Detection)
 2. Feature Extraction
