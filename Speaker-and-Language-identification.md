@@ -133,12 +133,6 @@ makrai@ron:~$ source ~/tool/python/venv/bin/activate
 
 # Kaldi
 
-## Why Kaldi?
-
-Among existing speech tools, Kaldi seems to be the best choice
-* it performs best in Gaida et al (2014) who compare it to HTK (in association with the decoders HDecode and Julius) and CMU Sphinx (with the decoders pockets phinx and Sphinx-4). HTK is mentioned in the Kaldi documentation as a serious alternative.
-* it is C++ (the others are in C or seem to be mixed)
-
 ## tutor
   * http://kaldi-asr.org/doc/tutorial.html, especially
     * http://kaldi-asr.org/doc/io_tut.html
@@ -156,7 +150,11 @@ Among existing speech tools, Kaldi seems to be the best choice
 
 * speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
 
-## neural speech recognition 
+## speech recognition
+
+Kaldi performs best in Gaida et al (2014) who compare it to HTK (in association with the decoders HDecode and Julius) and CMU Sphinx (with the decoders pockets phinx and Sphinx-4).
+
+### neural  
 
 * http://www.cs.cmu.edu/~ymiao/kaldipdnn.html
 * http://kaldi-asr.org/doc/dnn.html
