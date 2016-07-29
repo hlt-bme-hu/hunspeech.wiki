@@ -133,11 +133,6 @@ makrai@ron:~$ source ~/tool/python/venv/bin/activate
 
 # Kaldi
 
-## tutor
-  * http://kaldi-asr.org/doc/tutorial.html, especially
-    * http://kaldi-asr.org/doc/io_tut.html
-    * http://kaldi-asr.org/doc/data_prep.html
-
 ## installation
 
 * official site of Kaldi is http://kaldi-asr.org/
@@ -148,7 +143,10 @@ makrai@ron:~$ source ~/tool/python/venv/bin/activate
 
 * [repo](https://github.com/idiap/kaldi-ivector) (or https://www.idiap.ch/scientific-research/resources/kaldi-ivector)
 
-* speaker recognition, ivector: https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc
+* [extracting ivectors from wav files for speaker recognition](https://groups.google.com/forum/#!topic/kaldi-help/FwTH0WMuGFc)
+  * http://kaldi-asr.org/doc/tutorial.html, especially
+    * http://kaldi-asr.org/doc/io_tut.html
+    * http://kaldi-asr.org/doc/data_prep.html
 
 ## speech recognition
 
@@ -168,19 +166,13 @@ Kaldi performs best in Gaida et al (2014) who compare it to HTK (in association 
 # Bibliography
 
 * Bing Jiang, Yan Song, Si Wei, Jun-Hua Liu at al (2014) Deep Bottleneck Features for Spoken Language Identification
-
 * L.F. Lamel and J.L. Gauvain (1994) Language Identification Using Phone-based Acoustic Likelihoods
-
 * Wei-Wei Liu (2014) Phonotactic language recognition based on DNN-HMM acoustic model
-
 * Grégoire Montavon (2009) Deep learning for spoken language identification
-
 * M. Sugiyama (1991) Automatic language recognition using acoustic features
-
 * Marc A Zissman and Kay M Berkling (2001) Automatic language identification
 
 ### Shifted delta cepstral features
 
 * Torres-Carrasquillo PA, Singer E, Kohler MA, et al.. (2002) Approaches to language identification using Gaussian mixture models and shifted delta cepstral features. In: Proceedings of the Annual Conference of the ISCA         
-
 * W.M. Campbell, J.P. Campbell, D.A. Reynolds, E. Singer, P.A. Torres-Carrasquillo (2004) Support vector machines for speaker and language recognition
