@@ -1,8 +1,8 @@
 # workshop and shared task
 
 * [Odyssey:](http://www.speakerodyssey.com/) The Speaker and Language Recognition Workshop
-* NIST 2015 Language Recognition i-Vector Machine Learning Challenge [page 1](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [page 2](https://ivectorchallenge.nist.gov/)
 * NIST Language Recognition Evaluation [1996--2009](http://www.itl.nist.gov/iad/mig/tests/lre/), [2011](http://www.nist.gov/itl/iad/mig/lre11.cfm), [2015](http://www.nist.gov/itl/iad/mig/lre15.cfm)
+* NIST 2015 Language Recognition i-Vector Machine Learning Challenge [page 1](http://www.signalprocessingsociety.org/technical-committees/list/sl-tc/spl-nl/2015-11/2015-11-iVector/), [page 2](https://ivectorchallenge.nist.gov/)
 
 # bib
 
