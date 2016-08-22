@@ -26,9 +26,9 @@ This works for mp3 too. The output is in seconds.
 
     ffmpeg -i in.mp3 out.wav
 
-## .sph: a-law to u-law (by Uwe)
+## from a-law formatted .sph
 
-Florian Schiel from the IPS suggested to use '-t raw', since for some
+Use '-t raw', since for some
 reason sox does not bring together sph and a-law.
 And indeed -- this gives a nist which can be further processed by sox:
 
@@ -42,7 +42,7 @@ this points somewhat into the right direction.
 to complete the picture (still assuming that sample rate is known).
 This is how to convert unprocessable sph to wav:
 
-    sox -t raw -e a-law -r 8000 in.sph out.wav trim 1024s
+    sox -t raw -e a-law -r 8000 in.sph -e signed-integer out.wav trim 1024s
 
 ### header problem and solution
 
@@ -52,5 +52,5 @@ the length of the nist header is dynamic. Thus one should try something like
 
 ```
 HeadBytes=$(head -n 2 in.nist | tail -n +2)
-sox -t raw -e a-law -r 8000 in.nist out.wav trim ${HeadBytes}s
+sox -t raw -e a-law -r 8000 in.nist -e signed-integer out.wav trim ${HeadBytes}s
 ```
