@@ -1,1 +1,0 @@
-(There are some neural references on the [bib page](Bibliography))
